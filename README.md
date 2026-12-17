@@ -9,6 +9,6 @@
 
 ## Business Systems
 
-**[Enterprise SMS Integration](https://elian-arrazate.github.io/#projects)** · MIS Business Honors Practicum
-
-I served as Technical & Data Lead on a client project focused on improving SMS communications for disaster volunteers. My work covered system integration, data validation, and workflow automation.
+| Project | My contribution | Evidence |
+| --- | --- | --- |
+| **Enterprise SMS Integration** · MIS Business Honors Practicum | Served as Technical & Data Lead on a client project focused on improving SMS communications for disaster volunteers. My work covered system integration, data validation, and workflow automation. | [Portfolio project](https://elian-arrazate.github.io/#projects) |
