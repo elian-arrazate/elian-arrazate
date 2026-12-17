@@ -1,10 +1,5 @@
 <h1 align="center">Elian Arrazate</h1>
-<p align="center"><em>Identity &amp; Access Management · IT Support · Business Systems</em></p>
-<p align="center"><a href="https://elian-arrazate.github.io/">Visit my portfolio</a> · <a href="https://www.linkedin.com/in/elianarrazate/">LinkedIn</a></p>
-
-> I build hands-on labs to practice employee onboarding, access management, and IT troubleshooting. I document what I changed and how I verified it so others can follow my work.
-
-## Identity & Access Management
+## Featured IAM project
 
 | Project | What I built | Evidence |
 | --- | --- | --- |
