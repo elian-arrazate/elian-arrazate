@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Elian Arrazate
 
-<!--
-**elian-arrazate/elian-arrazate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m interested in how people get the right access at work and how IT teams troubleshoot when something goes wrong. I use hands-on labs to practice both and document what I learn.
 
-Here are some ideas to get you started:
+## Featured project · Active Directory onboarding lab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I built an onboarding lab for a fictional healthcare company, organized users across four departments, and verified 15 accounts with PowerShell. I also investigated a simulated access ticket and documented what I changed and how I verified the fix.
+
+[Read the case study](https://github.com/elian-arrazate/basic-employee-onboarding-ad-rbac) · [Watch the walkthrough](https://www.loom.com/share/ac0a9638b8a842c582c508f45e080196)
+
+**Next up:** Microsoft Entra ID.
+
+[Visit my portfolio](https://elian-arrazate.github.io/)
