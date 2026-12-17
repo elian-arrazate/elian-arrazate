@@ -1,13 +1,13 @@
-# Hi, I’m Elian Arrazate
+<h1 align="center">Elian Arrazate</h1>
+<p align="center"><em>Identity &amp; Access Management · IT Support · Business Systems</em></p>
+<p align="center"><a href="https://elian-arrazate.github.io/">Visit my portfolio</a></p>
 
-I’m interested in how people get the right access at work and how IT teams troubleshoot when something goes wrong. I use hands-on labs to practice both and document what I learn.
+> I build hands-on labs to practice employee onboarding, access management, and IT troubleshooting. I document what I changed and how I verified it so others can follow my work.
 
-## Featured project · Active Directory onboarding lab
+## Identity & Access Management
 
-I built an onboarding lab for a fictional healthcare company, organized users across four departments, and verified 15 accounts with PowerShell. I also investigated a simulated access ticket and documented what I changed and how I verified the fix.
-
-[Read the case study](https://github.com/elian-arrazate/basic-employee-onboarding-ad-rbac) · [Watch the walkthrough](https://www.loom.com/share/ac0a9638b8a842c582c508f45e080196)
+| Project | What I built | Evidence |
+| --- | --- | --- |
+| **Active Directory onboarding lab** | Built an Active Directory domain for a fictional healthcare company. Set up role-based access across four departments, verified 15 accounts with PowerShell, and resolved a simulated access ticket. | [Case study](https://github.com/elian-arrazate/basic-employee-onboarding-ad-rbac) · [Video walkthrough](https://www.loom.com/share/ac0a9638b8a842c582c508f45e080196) |
 
 **Next up:** Microsoft Entra ID.
-
-[Visit my portfolio](https://elian-arrazate.github.io/)
